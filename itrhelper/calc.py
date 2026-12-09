@@ -185,6 +185,8 @@ def residency(days_in_india, days_prev_4_years, citizen_or_pio_visiting=True, in
         elif citizen_or_pio_visiting and indian_income > 1500000 and days_in_india >= 120:
             status = "resident (likely RNOR)"
             reasons.append("Indian citizen/PIO visiting with Indian income above 15 lakh: 120-day test met.")
+        elif not citizen_or_pio_visiting:
+            reasons.append("Fewer than 60 days in India this year.")
         else:
             reasons.append("The 60-day test is replaced by 182 days for Indian citizens/PIOs visiting India.")
     else:
