@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Write(./private/**)",
+      "Edit(./private/**)",
+      "Bash(python -m itrhelper calc:*)",
+      "Bash(python3 -m itrhelper calc:*)",
+      "Bash(python -m itrhelper aggregate:*)",
+      "Bash(python3 -m itrhelper aggregate:*)",
+      "WebFetch(domain:www.incometax.gov.in)",
+      "WebFetch(domain:incometax.gov.in)",
+      "WebFetch(domain:www.incometaxindia.gov.in)",
+      "WebFetch(domain:incometaxindia.gov.in)"
+    ],
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(git push:*)",
+      "Bash(git add -f:*)",
+      "Bash(git add --force:*)",
+      "Bash(python -m itrhelper extract:*)",
+      "Bash(python3 -m itrhelper extract:*)",
+      "Bash(python -m itrhelper run:*)",
+      "Bash(python3 -m itrhelper run:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

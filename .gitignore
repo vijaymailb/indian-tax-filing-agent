@@ -1,0 +1,14 @@
+# Personal data never gets committed
+private/*
+!private/README.md
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.json.bak
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/

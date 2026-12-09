@@ -1,0 +1,61 @@
+{
+  "_note": "Amounts in INR. status: 'reported' = seen in published sources on 2026-12-09, 'unverified' = from memory, check before use, 'verified' = checked against Act/CBDT text. FY 2025-26 = AY 2026-27 (Income-tax Act 1961). FY 2026-27 = Tax Year 2026-27 (Income-tax Act 2025).",
+  "_sources": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf",
+    "https://www.incometaxindia.gov.in/w/section-112a-60",
+    "https://taxclue.in/income-tax-slab-fy-2026-27",
+    "https://kyatax.com/income-tax-slabs.html",
+    "https://cleartax.in/s/india-germany-dtaa",
+    "https://www.businesstoday.in/personal-finance/tax/story/itr-due-dates-revised-returns-and-audit-penalties-3-big-tax-changes-from-ay-2026-27-537295-2026-06-17"
+  ],
+  "years": {
+    "2025-26": {
+      "new_slabs": {"value": [[400000, 0.0], [800000, 0.05], [1200000, 0.10], [1600000, 0.15], [2000000, 0.20], [2400000, 0.25], [null, 0.30]], "status": "reported"},
+      "new_standard_deduction": {"value": 75000, "status": "reported"},
+      "new_rebate_income_limit": {"value": 1200000, "status": "reported"},
+      "new_rebate_max": {"value": 60000, "status": "reported"},
+      "old_slabs": {"value": [[250000, 0.0], [500000, 0.05], [1000000, 0.20], [null, 0.30]], "status": "reported"},
+      "old_standard_deduction": {"value": 50000, "status": "reported"},
+      "old_rebate_income_limit": {"value": 500000, "status": "reported"},
+      "old_rebate_max": {"value": 12500, "status": "reported"},
+      "cess_rate": {"value": 0.04, "status": "unverified"},
+      "surcharge_threshold": {"value": 5000000, "status": "unverified"},
+      "stcg_111a_rate": {"value": 0.20, "status": "reported"},
+      "ltcg_112a_rate": {"value": 0.125, "status": "reported"},
+      "ltcg_112a_exemption": {"value": 125000, "status": "reported"},
+      "cap_80c": {"value": 150000, "status": "unverified"},
+      "cap_80ccd1b": {"value": 50000, "status": "unverified"},
+      "cap_80d_self": {"value": 25000, "status": "unverified"},
+      "cap_80d_parents": {"value": 25000, "status": "unverified"},
+      "cap_80d_parents_senior": {"value": 50000, "status": "unverified"},
+      "cap_80tta": {"value": 10000, "status": "unverified"},
+      "cap_home_loan_interest_self_occupied": {"value": 200000, "status": "unverified"},
+      "dtaa_germany_interest_rate": {"value": 0.10, "status": "reported"},
+      "nro_interest_tds_rate": {"value": 0.30, "status": "reported"}
+    },
+    "2026-27": {
+      "new_slabs": {"value": [[400000, 0.0], [800000, 0.05], [1200000, 0.10], [1600000, 0.15], [2000000, 0.20], [2400000, 0.25], [null, 0.30]], "status": "reported"},
+      "new_standard_deduction": {"value": 75000, "status": "reported"},
+      "new_rebate_income_limit": {"value": 1200000, "status": "reported"},
+      "new_rebate_max": {"value": 60000, "status": "reported"},
+      "old_slabs": {"value": [[250000, 0.0], [500000, 0.05], [1000000, 0.20], [null, 0.30]], "status": "reported"},
+      "old_standard_deduction": {"value": 50000, "status": "reported"},
+      "old_rebate_income_limit": {"value": 500000, "status": "reported"},
+      "old_rebate_max": {"value": 12500, "status": "reported"},
+      "cess_rate": {"value": 0.04, "status": "unverified"},
+      "surcharge_threshold": {"value": 5000000, "status": "unverified"},
+      "stcg_111a_rate": {"value": 0.20, "status": "unverified"},
+      "ltcg_112a_rate": {"value": 0.125, "status": "unverified"},
+      "ltcg_112a_exemption": {"value": 125000, "status": "unverified"},
+      "cap_80c": {"value": 150000, "status": "unverified"},
+      "cap_80ccd1b": {"value": 50000, "status": "unverified"},
+      "cap_80d_self": {"value": 25000, "status": "unverified"},
+      "cap_80d_parents": {"value": 25000, "status": "unverified"},
+      "cap_80d_parents_senior": {"value": 50000, "status": "unverified"},
+      "cap_80tta": {"value": 10000, "status": "unverified"},
+      "cap_home_loan_interest_self_occupied": {"value": 200000, "status": "unverified"},
+      "dtaa_germany_interest_rate": {"value": 0.10, "status": "reported"},
+      "nro_interest_tds_rate": {"value": 0.30, "status": "reported"}
+    }
+  }
+}
